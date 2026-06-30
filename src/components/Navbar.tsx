@@ -19,7 +19,7 @@ export function Navbar() {
           >
             <CheckCircle2 className="h-5 w-5" />
           </span>
-          <span className="text-lg font-bold tracking-tight">Taskly</span>
+          <span className="text-lg font-bold tracking-tight">Task Manager</span>
         </Link>
 
         <div className="hidden md:flex items-center gap-8 text-sm font-medium">
